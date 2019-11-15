@@ -38,5 +38,5 @@
    "data_getter_type": "SQL",
    "data_getter_data_source": "ATHENA",
    "data_getter_template": "SELECT @columns@ FROM @env@.fraud_score @where@",
-   "acl_endpoint": '{ "program" : "all", "org_type" : 'bank" }'
+   "acl_endpoint": '{ "supplements" : ["fraudstream"] }'
 }
