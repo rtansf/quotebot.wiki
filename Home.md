@@ -7,7 +7,9 @@
    "endpoint": "/fraud_score",
    "maxrows": 2000,
    "csv_download": false,
-   "default_filter": "{\"single\": {\"column\": \"program\", \"operator\": \"=\", \"value\": \"test\"}}",
+   "default_filter": '''
+        {"single": {"column": "program", "operator": "=", "value": "test_program"}}
+   ''',
    "data_getter_type": "SQL",
    "data_getter_data_source": "ATHENA",
    "data_getter_template": "SELECT @columns@ FROM @env@.fraud_score @where@",
