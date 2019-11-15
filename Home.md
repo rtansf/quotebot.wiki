@@ -7,7 +7,7 @@
    "endpoint": "/fraud_score",
    "maxrows": 2000,
    "csv_download": false,
-   "default_filter": "{\"single\": {\"column\": \"program\", \"operator\": \"=\", \"value\": \"aff\"}}",
+   "default_filter": "{\"single\": {\"column\": \"program\", \"operator\": \"=\", \"value\": \"test\"}}",
    "data_getter_type": "SQL",
    "data_getter_data_source": "ATHENA",
    "data_getter_template": "SELECT @columns@ FROM @env@.fraud_score @where@",
@@ -18,10 +18,10 @@
        "column_name": "acting_user_token",
        "column_type": "string",
        "display_name": "Acting User Token",
-       "description": "",
+       "description": "Acting User Token",
        "filterable": true,
        "return_by_default": true,
-       "pii": false,
+       "pii": true,
        "custom_column_name": ""
      },
      {
