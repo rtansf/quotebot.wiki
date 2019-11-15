@@ -16,7 +16,8 @@
        "filterable": true,
        "return_by_default": true,
        "pii": true,
-       "custom_column_name": ""
+       "custom_column_name": "",
+       "acl" : {}
      },
      {
        "column_name": "amount",
@@ -26,7 +27,8 @@
        "filterable": true,
        "return_by_default": true,
        "pii": false,
-       "custom_column_name": ""
+       "custom_column_name": "",
+       "acl" : { "org_type" : ["Internal, Bank"] }
      }
      ...
    ]
@@ -36,6 +38,5 @@
    "data_getter_type": "SQL",
    "data_getter_data_source": "ATHENA",
    "data_getter_template": "SELECT @columns@ FROM @env@.fraud_score @where@",
-   "acl_endpoint": "{}",
-   "acl_columns": "{}"
+   "acl_endpoint": '{ "program" : "all", "org_type" : 'bank" }'
 }
