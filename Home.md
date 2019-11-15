@@ -17,10 +17,10 @@
    "acl_columns": "{}",
    "columns": [
      {
-       "column_name": "acting_user_token",
+       "column_name": "program",
        "column_type": "string",
-       "display_name": "Acting User Token",
-       "description": "Acting User Token",
+       "display_name": "Program",
+       "description": "Program",
        "filterable": true,
        "return_by_default": true,
        "pii": true,
