@@ -1,20 +1,12 @@
 ```
 {
    "rep_name": "fraud_score",
+   "endpoint": "/fraud_score",
    "category": "fraud",
    "display_name": "Fraud Score",
    "description": "Transaction Fraud Score Report",
-   "endpoint": "/fraud_score",
    "maxrows": 2000,
    "csv_download": false,
-   "default_filter": '
-        {"single": {"column": "program", "operator": "=", "value": "test_program"}}
-   ',
-   "data_getter_type": "SQL",
-   "data_getter_data_source": "ATHENA",
-   "data_getter_template": "SELECT @columns@ FROM @env@.fraud_score @where@",
-   "acl_endpoint": "{}",
-   "acl_columns": "{}",
    "columns": [
      {
        "column_name": "program",
@@ -37,4 +29,13 @@
        "custom_column_name": ""
      }
      ...
+   ]
+   "default_filter": '
+        {"single": {"column": "program", "operator": "=", "value": "test_program"}}
+   ',
+   "data_getter_type": "SQL",
+   "data_getter_data_source": "ATHENA",
+   "data_getter_template": "SELECT @columns@ FROM @env@.fraud_score @where@",
+   "acl_endpoint": "{}",
+   "acl_columns": "{}"
 }
