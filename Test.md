@@ -3,7 +3,13 @@ SELECT requested_amount from fraud_score WHERE requested_amount NOT IN ('XXX','Y
 ```
 
 ```
-{ "single" : { "column" : "requested_amount", "operator" : "not in", "value" : ["XXX', 'YYY] }}
+{
+   "single" : { 
+       "column" : "requested_amount",
+       "operator" : "not in", 
+       "value" : ["XXX', 'YYY] 
+   }
+}
 
 ```
 
