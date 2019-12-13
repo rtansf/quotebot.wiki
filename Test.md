@@ -37,7 +37,8 @@ SELECT * from fraud_score WHERE requested_amount NOT IN ('XXX','YYYY')
 ```
 
 ```
-SELECT * FROM transactions WHERE zip_code IN ('88888', '99999') OR program = 'xxx' AND merchant_code = 'yyy'
+SELECT * FROM transactions 
+   WHERE zip_code IN ('88888', '99999') OR program = 'xxx' AND merchant_code = 'yyy'
 ```
 
 
