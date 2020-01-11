@@ -45,7 +45,7 @@
 ```
 MQT_3DS_1:
     display_name: Requested_amount_threshold
-    description: Exempt if requested amount is less than X and there were 0 auths in the last hour
+    description: Exempt if requested amount is less than X and 0 auths in the last hour
     logic: 'acsRequest.request_amount < :request_amount: && stats3DS.auth_count_1_hr = 0'
     owner_prg_short_code: marqeta
     tags: '{"is_3ds_rule" : true, "exemption_code" : "amount_no_auths"}'
