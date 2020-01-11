@@ -50,8 +50,8 @@ MQT_3DS_1:
     owner_prg_short_code: marqeta
     tags: '{"is_3ds_rule" : true, "exemption_code" : "amount_no_auths"}'
     params:
-        - param_name: request_amount
-          display_name: Request Amount
-          description: The transacted amount
+        - param_name: amount
+          display_name: Amount
+          description: The requested amount
           param_type: float
 ```
