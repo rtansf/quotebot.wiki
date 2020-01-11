@@ -40,3 +40,4 @@
    "data_getter_template": "SELECT @columns@ FROM @env@.fraud_score @where@",
    "acl_endpoint": '{ "supplements" : ["fraudstream"] }'
 }
+```
