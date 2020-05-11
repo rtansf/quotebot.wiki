@@ -1,19 +1,18 @@
-|  Column |  Type | 
-|---|---|
-|  BeneficialOwnerFirstName | String  |
-|  BeneficialOwnerMiddleName | String  |
-|  BeneficialOwnerLastName |  String |
-|  BeneficialOwnerTitle |  String |
-|  BeneficialOwnerHomeAddress |  String |
-|  BeneficialOwnerCity |  String |
-|  BeneficialOwnerState |  String |
-|  BeneficialOwnerZip|  String |
-|  BeneficialOwnerPhone |  String |
-|  BeneficialOwnerSSN |  String |
-|  BeneficialOwnerDOB |  Date |
-|  BeneficialOwnerPhone |  String |
-|  AttesterName |  String |
-|  AttesterTitle |  String |
-|  AttestationConsent |  Boolean |
-|  AttestationDate |  Timestamp |
+|  Column |  Type | Required for KYB | Notes |
+|---|---|---|---|
+|  BeneficialOwnerFirstName | String  | Yes | |
+|  BeneficialOwnerMiddleName | String  | No | |
+|  BeneficialOwnerLastName |  String | Yes | |
+|  BeneficialOwnerTitle |  String | No | |
+|  BeneficialOwnerHomeAddress |  String | Yes | |
+|  BeneficialOwnerCity |  String | Yes | |
+|  BeneficialOwnerState |  String | Yes | |
+|  BeneficialOwnerZip|  String | Yes | |
+|  BeneficialOwnerPhone |  String | No | | 
+|  BeneficialOwnerSSN |  String | Yes | Encrypted at rest |
+|  BeneficialOwnerDOB |  Date | Yes | |
+|  AttesterName |  String | Yes | |
+|  AttesterTitle |  String | Yes | |
+|  AttestationConsent |  Boolean | Yes | |
+|  AttestationDate |  Timestamp | Yes | |
 
