@@ -38,8 +38,8 @@
 For example,
 ```
 {
-  "token": "kyctest7",
-  "business_token": "abc117",
+  "token": "kyb_test",
+  "business_token": "business_test",
   "status": "PENDING",
   "results": [
     {
