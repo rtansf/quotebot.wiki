@@ -19,7 +19,7 @@
 
 ```
 {
-  "business_token":"business_test",
+  "business_token" : "business_test",
   "token" : "kyb_test"
 }
 ```
