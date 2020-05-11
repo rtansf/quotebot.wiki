@@ -16,6 +16,14 @@
 |  AttestationConsent |  Boolean | Yes | |
 |  AttestationDate |  Timestamp | Yes | |
 
+
+```
+{
+  "business_token":"business_test",
+  "token" : "kyb_test"
+}
+```
+
 ```
 {
   "token": "<string>",
