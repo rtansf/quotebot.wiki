@@ -16,6 +16,13 @@
 |  AttestationConsent |  Boolean | Yes | |
 |  AttestationDate |  Timestamp | Yes | |
 
+```
+{
+  "business_token" : "<string>",
+  "token" : "<string>"
+}
+```
+Example:
 
 ```
 {
