@@ -16,6 +16,7 @@
 |  AttestationConsent |  Boolean | Yes | |
 |  AttestationDate |  Timestamp | Yes | |
 
+**Request:**
 ```
 {
   "business_token" : "<string>",
@@ -23,7 +24,6 @@
 }
 ```
 Example:
-
 ```
 {
   "business_token" : "business_test",
@@ -31,6 +31,7 @@ Example:
 }
 ```
 
+**Response:**
 ```
 {
   "token": "<string>",
@@ -50,7 +51,7 @@ Example:
   ]
 }
 ```
-For example,
+Example,
 ```
 {
   "token": "kyb_test",
